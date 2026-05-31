@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="integer_pointers/integer_pointers.vcxproj" Id="4aa89395-abe2-4b6a-84a0-1995e715caae" />
+</Solution>
